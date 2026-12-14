@@ -1,0 +1,146 @@
+---
+layout: default
+overview: true
+---
+
+<div class="container">
+    <div class="row">
+        <div class="col-lg-12">
+            <img src="/assets/Screenplaybw.jpg" height="auto" width="100%">
+        </div>
+    </div>
+
+<br>
+
+<h2 class="page-heading">CS239: Scripting (past, present, and future)</h2>
+
+
+<p class="homepage">
+    <b>Course ID:</b> CS239</br>
+    <b>Instructor:</b> Konstantinos Kallas (he/they)
+        (<a href="mailto:kkallas@ucla.edu">kkallas@ucla.edu</a>) 
+        <!-- The link is absolute in case this website goes under some other directory at some point -->
+        (<a href="https://angelhof.github.io/">Website</a>) </br>
+    <b>Meeting Time & Location:</b> Tuesdays/Thursdays 4:00-5:50PM -- Boelter 5252</br>
+    <b>Office Hours:</b> By appointment 
+</p>
+
+<h3 class="page-heading">Synopsis</h3>
+
+<p class="homepage">
+    This graduate-level course focuses on scripts, not like the one in the image above, but rather scripts written in what are often called scripting languages, like Python, Javascript, and the shell. Scripting languages have ben pervasively used throughout the hisotry of computing due to their simplicity, succinctness, and expressive power; at the same time they have consistently been hard to analyze, optimize, and reason about, especially compared to other languages. In this class, we will learn some of the fundamental characteristics of scripts, where they can be useful, and how we can develop techniques to improve them. We will focus in particular on the interplay of scripting with AI agents, which both (1) heavily use scripts, and (2) create new opportunities to improve scripting for good.
+</p>
+
+
+<p class="homepage">
+    The class is heavily focused on research, and a key goal is for students to conduct a challenging research project in groups until the end of the quarter. Students will form groups early in the class and use the class readings to inform the approach they take for their project. Each group will make a final report and presentation. Students are also expected to heavily participate during lecture, leading discussions on the readings. 
+</p>
+
+
+
+
+<!-- <p class="homepage">
+By the end of the course, students should be able to:
+<ul>
+    <li>
+        Identify open research problems in the intersection of systems, programming languages, and agentic systems.
+    </li>
+    <li>
+        Read papers critically and write constructive reviews.
+    </li>
+    <li>
+        Plan, structure, and conduct research on an open problem.
+    </li>
+</ul>
+  
+</p> -->
+
+<p class="homepage">
+The size of the class is very limited and requires background in a combination of programming languages, software systems, and agentic systems. Since it is a research heavy class, PhD students will get a priority. If you are interested in the class and haven't managed to enroll, come to the first class and talk to the instructor.
+</p>
+
+<h3 class="page-heading">Prerequisites</h3>
+
+<p class="homepage">
+Having taken courses on systems or programming languages topics. Having programmed using agentic systems and having written programs that affect the surrounding environment. A key prerequisite is to be interested in doing research! 
+Some possibly relevant courses are: 
+Distributed Systems (CS 134), 
+Compilers (CS 132), 
+Programming Languages (CS 131), 
+Operating Systems (CS 111), 
+Web Applications (CS 144),
+Parallel and Distributed Computing (CS 133), 
+Data Management Systems (CS 143), 
+and Networks (CS 118). 
+<!-- These are advanced courses so letting them out for now -->
+<!-- Big Data Systems (CS 214), -->
+<!-- Parallel Programming (CS 233A), -->
+<!-- Advanced Operating Systems (CS 235), -->
+</p>
+
+<h3 class="page-heading">Grading</h3>
+
+<p class="homepage">
+Response papers (20%); Participation/Discussion (40%); Project (40%).
+</p>
+
+<h3 class="page-heading">Response papers</h3>
+
+<p class="homepage">
+Students will prepare an insightful critique of the 
+assigned papers due at the beginning of class. 
+These response papers should address the following three axes: 
+    problem statement,
+    key insight,
+    evaluation.
+Read 
+<a href="https://angelhof.github.io/2024/08/21/how_to_read_a_systems_paper.html">this post</a> 
+for more context on important axes of systems papers. 
+The response papers can be as short as 0.5 pages and no longer than 1 page.
+</p>
+
+<h3 class="page-heading">Participation/Discussion</h3>
+
+<p class="homepage">
+This course focuses heavily on class participation and discussion. 
+Students are expected to read the assigned papers and be active in class while discussing the papers and projects.
+</p>
+
+<!-- <p class="homepage">
+The class will be organized into three groups. 
+The first group leads the discussion, the second group discusses the paper from the perspective of the author, the third group discusses the paper from the perspective of a critic. Group assignments will rotate throughout the semester. Attendance is expected and will count towards participation. Please contact the instructor if special circumstances will cause you to miss class.
+</p> -->
+
+<h3 class="page-heading">Project</h3>
+
+<p class="homepage">
+Students will team up in groups and conduct research on selected project topics, and then keep working on this research until the final project in the end of the class, when they will have to prepare a report and presentation.
+</p>
+
+<h3 class="page-heading">Reading list</h3>
+
+<p class="homepage">
+We will be reading papers from conferences like: 
+SOSP, PLDI, OSDI, ASPLOS, NSDI, EuroSys, POPL, ATC, OOPSLA, ICFP, and SoCC.
+</p>
+
+<p class="homepage">
+Here is a tentative list of papers that we will read:
+</p>
+
+
+<ul>
+    <li><a href="https://www.usenix.org/conference/osdi26/presentation/lamprou">try: Controlling Opaque-Component Effects with Semisolates and Try (OSDI 26)</a></li>
+    <li><a href="https://doi.org/10.1145/3830418.3843861">SaSh: Ahead-of-Time Analysis of Shell Program Effects (SOSP 26)</a></li>
+    <li><a href="https://www.usenix.org/conference/atc22/presentation/curtsinger">Riker: Always-Correct and Fast Incremental Builds from Simple Specifications (ATC 22)</a></li>
+    <li><a href="https://arxiv.org/abs/2611.25599">Tether: Verified Stateful Policy Engine for System-Level Monitoring of Agents (arXiv 26)</a></li>
+    <li><a href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/48bb60a0c0aebb4142bf314bd1a5c6a0-Abstract-Conference.html">Verified Code Transpilation with LLMs (NeurIPS 24)</a></li>
+    <li><a href="https://www.usenix.org/conference/osdi26/presentation/lin-hannah">ECO: An AI-Driven Code Efficiency Optimizer for Warehouse Scale Computers (OSDI 26)</a></li>
+    <li><a href="https://arxiv.org/abs/2510.14279">Caruca: Effective and Efficient Specification Mining for Opaque Software Components (arXiv 25)</a></li>
+    <li><a href="https://arxiv.org/abs/2604.19657">GAAP: An AI Agent Execution Environment to Safeguard User Data (arXiv 26)</a></li>
+    <li><a href="https://arxiv.org/abs/2406.13856">Kishu: Time-Traveling for Computational Notebooks (VLDB 24)</a></li>
+    <li><a href="https://www.usenix.org/conference/osdi23/presentation/berger">Scalene: Triangulating Python Performance Issues with Scalene (OSDI 23)</a></li>
+</ul>
+
+
+
